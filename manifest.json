@@ -1,0 +1,14 @@
+{
+  "name": "Kana – hiragana és katakana",
+  "short_name": "Kana",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f2433",
+  "theme_color": "#1f2433",
+  "lang": "hu",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
